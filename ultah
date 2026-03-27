@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Sayang ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    text-align: center;
+    font-family: Arial;
+    background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+    color: white;
+}
+.container {
+    padding: 20px;
+}
+img {
+    width: 250px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+.button {
+    background: white;
+    color: pink;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>🎂 Happy Birthday Sayang ❤️</h1>
+
+<p>Selamat ulang tahun ya 💖<br>
+Semoga panjang umur dan selalu bahagia</p>
+
+<img src="foto_kalian.jpg" alt="foto kita">
+
+<p>
+Terima kasih sudah hadir di hidup aku,<br>
+aku bersyukur banget punya kamu 🥺💕
+</p>
+
+<p>
+Aku akan selalu ada buat kamu,<br>
+hari ini, besok, dan seterusnya ❤️
+</p>
+
+<a class="button" onclick="alert('Aku sayang kamu ❤️')">Klik ini 💌</a>
+
+</div>
+
+</body>
+</html>
